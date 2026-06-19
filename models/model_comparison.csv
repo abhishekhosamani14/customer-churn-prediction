@@ -1,0 +1,9 @@
+,mean_cv_roc_auc,best_params,tuning_time_sec
+CatBoost,0.9729388306634142,"{'learning_rate': 0.2, 'iterations': 200, 'depth': 4}",25.522229194641113
+LightGBM,0.9722369404842018,"{'num_leaves': 63, 'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.2}",4.972113609313965
+Gradient Boosting,0.9720889063051368,"{'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.2}",23.637043714523315
+XGBoost,0.9711602294405811,"{'subsample': 0.7, 'n_estimators': 100, 'max_depth': 3, 'learning_rate': 0.1}",11.403156995773315
+Random Forest,0.9699702473991996,"{'n_estimators': 200, 'min_samples_split': 10, 'max_depth': None}",18.45893621444702
+AdaBoost,0.9677685130027196,"{'n_estimators': 100, 'learning_rate': 1.0}",21.298564195632935
+Logistic Regression,0.9633531919429192,"{'penalty': 'l2', 'C': np.float64(100.0)}",12.594023704528809
+Decision Tree,0.9580317172364975,"{'min_samples_split': 5, 'max_depth': 5, 'criterion': 'entropy'}",1.6741917133331299
